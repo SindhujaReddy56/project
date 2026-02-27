@@ -1,0 +1,13 @@
+.tryon-container {
+    text-align: center;
+  }
+  
+  .input-video {
+    display: none;
+  }
+  
+  .output-canvas {
+    border: 2px solid black;
+    margin-top: 20px;
+  }
+  

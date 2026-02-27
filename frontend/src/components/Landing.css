@@ -1,0 +1,46 @@
+.landing-container {
+  height: 100vh;
+  width: 100vw;
+  background-image: url("/landing-bg.jpg"); /* image from public folder */
+  background-size: cover;      /* cover entire page */
+  background-position: center; /* center the image */
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dark overlay for better text visibility */
+.overlay {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 15px;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.start-btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: #2efff5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #ff004f;
+  transform: scale(1.05);
+}

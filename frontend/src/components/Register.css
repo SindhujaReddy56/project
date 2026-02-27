@@ -1,0 +1,72 @@
+/* FULL PAGE BACKGROUND */
+.register-page {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #cddfdc, #d0fafd);
+  }
+  
+  /* CARD */
+  .register-card {
+    background: white;
+    width: 360px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  /* BRAND */
+  .brand {
+    margin: 0;
+    font-size: 28px;
+    color: #1f2937;
+  }
+  
+  .subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 20px;
+  }
+  
+  /* INPUTS */
+  .register-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+  }
+  
+  /* BUTTON */
+  .register-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #2575fc;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .register-card button:hover {
+    background: #1d5fd3;
+  }
+  
+  /* SWITCH */
+  .switch {
+    margin-top: 15px;
+    font-size: 14px;
+  }
+  
+  .switch span {
+    color: #2575fc;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
