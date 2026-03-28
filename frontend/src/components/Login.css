@@ -1,67 +1,105 @@
-.login-page {
-  height: 100vh;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap');
+
+.login-page,
+.register-page {
+  min-height: calc(100vh - 60px);
   width: 100vw;
-  background: linear-gradient(135deg, #cfd6f5, #e2d4f0);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Segoe UI", sans-serif;
+  background: #1c1c1e;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 70% 10%, #2a2a1e 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 10% 90%, #1a1a10 0%, transparent 55%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'DM Sans', sans-serif;
+  padding: 2rem; box-sizing: border-box;
 }
 
-.login-card {
-  width: 380px;
-  background: #ffffff;
-  padding: 32px;
-  border-radius: 14px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
-  text-align: center;
+.login-card,
+.register-card {
+  width: 100%; max-width: 400px;
+  background: rgba(212,168,67,0.05);
+  border: 0.5px solid rgba(212,168,67,0.18);
+  border-radius: 18px;
+  padding: 2.5rem 2rem;
+  animation: fadeUp 0.5s ease both;
 }
 
-.login-card h2 {
-  margin-bottom: 20px;
-  font-size: 26px;
-  color: #111827;
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-.login-card input {
-  width: 100%;
-  padding: 12px;
-  margin-bottom: 14px;
-  border-radius: 8px;
-  border: 1px solid #d1d5db;
-  font-size: 14px;
+.login-card h2,
+.register-card h2 {
+  font-size: 22px; font-weight: 500; color: #f5f5f0; margin-bottom: 2px;
 }
 
-.login-card input:focus {
-  outline: none;
-  border-color: #6366f1;
+.card-sub {
+  font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: rgba(212,168,67,0.45); margin-bottom: 2rem;
 }
 
-.login-card button {
-  width: 100%;
-  padding: 12px;
-  background: #6d28d9;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  font-size: 15px;
-  cursor: pointer;
+.card-divider {
+  height: 0.5px;
+  background: linear-gradient(90deg, transparent, rgba(212,168,67,0.2), transparent);
+  margin-bottom: 2rem;
 }
 
-.login-card button:hover {
-  background: #5b21b6;
+.login-card input,
+.register-card input {
+  width: 100%; box-sizing: border-box;
+  background: rgba(212,168,67,0.06);
+  border: 0.5px solid rgba(212,168,67,0.18);
+  border-radius: 9px; padding: 12px 14px;
+  font-size: 14px; font-family: 'DM Sans', sans-serif;
+  color: #f5f5f0; outline: none; margin-bottom: 12px;
+  transition: border-color 0.2s, background 0.2s;
 }
 
-.register-text {
-  margin-top: 16px;
-  font-size: 14px;
+.login-card input::placeholder,
+.register-card input::placeholder { color: rgba(212,168,67,0.25); }
+
+.login-card input:focus,
+.register-card input:focus {
+  border-color: rgba(212,168,67,0.55);
+  background: rgba(212,168,67,0.1);
 }
 
-.register-text span {
-  color: #6d28d9;
-  cursor: pointer;
-  font-weight: 600;
+.login-card button,
+.register-card button {
+  width: 100%; padding: 13px;
+  background: linear-gradient(135deg, #b8860b, #d4a843);
+  border: none; border-radius: 9px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px; font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: #1c1c1e; cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+  box-shadow: 0 4px 20px rgba(212,168,67,0.25);
 }
-/* color: #6d28d9;
-  cursor: pointer;
-  font-weight: 600;*/
+
+.login-card button:hover,
+.register-card button:hover { opacity: 0.88; transform: translateY(-1px); }
+
+.forgot-text {
+  font-size: 12px; color: #d4a843;
+  text-align: right; margin-bottom: 14px;
+  margin-top: -4px; cursor: pointer;
+  transition: opacity 0.2s;
+}
+.forgot-text:hover { opacity: 0.7; }
+
+.register-text,
+.login-link-text {
+  margin-top: 1.5rem; font-size: 13px;
+  color: rgba(212,168,67,0.4); text-align: center;
+}
+
+.register-text span,
+.login-link-text a,
+.login-link-text span {
+  color: #d4a843; cursor: pointer;
+  font-weight: 500; text-decoration: none;
+}
+
+.msg-success { margin-top: 12px; font-size: 13px; color: #86efac; text-align: center; }
+.msg-error   { margin-top: 12px; font-size: 13px; color: #f87171; text-align: center; }
